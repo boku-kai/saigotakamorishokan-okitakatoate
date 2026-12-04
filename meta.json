@@ -1,0 +1,71 @@
+{
+ "id": "w315",
+ "repo": "saigotakamorishokan-okitakatoate",
+ "repository": "https://github.com/boku-kai/saigotakamorishokan-okitakatoate",
+ "title": "西郷隆盛書簡 大木喬任宛",
+ "writer": "西郷隆盛",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/11900942",
+   "title": "〔西郷隆盛書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900942",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900942/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900942/images/001.jpg",
+     "thumb": "ndl/11900942/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900942/R0000001",
+     "width": 9433,
+     "height": 3880,
+     "rect": [
+      3978,
+      94,
+      1352,
+      3034
+     ]
+    },
+    {
+     "file": "ndl/11900942/images/004.jpg",
+     "thumb": "ndl/11900942/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900942/R0000004",
+     "width": 9433,
+     "height": 3880,
+     "rect": [
+      2200,
+      150,
+      6980,
+      2900
+     ]
+    },
+    {
+     "file": "ndl/11900942/images/005.jpg",
+     "thumb": "ndl/11900942/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900942/R0000005",
+     "width": 9433,
+     "height": 3880,
+     "rect": [
+      4800,
+      150,
+      4250,
+      2900
+     ]
+    }
+   ]
+  }
+ ]
+}
